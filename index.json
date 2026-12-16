@@ -1765,6 +1765,25 @@
         }
       ],
       "新增日期": "2026-12-16T17:35:45+08:00"
+    },
+    {
+      "中文名稱": "聯電",
+      "英文名稱": "UMC",
+      "別名": [
+        "聯華電子",
+        "聯華電子股份有限公司",
+        "United Microelectronics Corporation",
+        "United Microelectronics"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/聯電_UMC_logo.svg",
+          "來源網址": "https://commons.wikimedia.org/wiki/File:UMC-Logo.svg",
+          "版權備註": "Wikimedia Commons，聯電官方註冊商標，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-16T17:37:46+08:00"
     }
   ]
 }
