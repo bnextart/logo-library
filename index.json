@@ -1947,6 +1947,50 @@
         }
       ],
       "新增日期": "2026-12-31T17:08:03+08:00"
+    },
+    {
+      "中文名稱": "立端科技",
+      "英文名稱": "Lanner Electronics",
+      "別名": [
+        "立端",
+        "Lanner",
+        "Lanner Inc.",
+        "Lanner Electronics Inc."
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/立端科技_Lanner_logo.svg",
+          "來源網址": "https://commons.wikimedia.org/wiki/File:Lanner_logo.svg（英文維基 Lanner Electronics 條目使用）",
+          "版權備註": "Wikimedia Commons 標示公有領域（簡單文字 logo）；2010 年上傳，官網 403 無法比對是否為現行版本"
+        }
+      ],
+      "新增日期": "2026-12-31T17:40:00+08:00"
+    },
+    {
+      "中文名稱": "達發科技",
+      "英文名稱": "Airoha Technology",
+      "別名": [
+        "達發",
+        "Airoha",
+        "Airoha Technology Corp.",
+        "Airoha Technology Corp"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/達發科技_Airoha_logo.svg",
+          "來源網址": "https://www.airoha.com/static/web/styles/images/public/logo2.svg（官網首頁 header）",
+          "版權備註": "達發科技官方網站取得，藍色版，僅供內部新聞/報導用途使用"
+        },
+        {
+          "標籤": "白字版",
+          "檔案": "assets/達發科技_Airoha_logo_白字版.svg",
+          "來源網址": "https://www.airoha.com/static/web/styles/images/public/logo1.svg（官網首頁 header）",
+          "版權備註": "達發科技官方網站取得，白色版，僅適用深色底，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T17:40:00+08:00"
     }
   ]
 }
