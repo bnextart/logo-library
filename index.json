@@ -1903,6 +1903,50 @@
         }
       ],
       "新增日期": "2026-12-31T15:00:24+08:00"
+    },
+    {
+      "中文名稱": "普鴻",
+      "英文名稱": "Provision",
+      "別名": [
+        "普鴻資訊",
+        "普鴻資訊股份有限公司",
+        "Provision Information"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/普鴻_Provision_logo.jpg",
+          "來源網址": "https://www.provision.com.tw/wp-content/uploads/2022/09/普鴻資訊.jpg（官網首頁 header）",
+          "版權備註": "普鴻資訊官方網站取得，JPG 白底，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T17:08:03+08:00"
+    },
+    {
+      "中文名稱": "合勤控",
+      "英文名稱": "Zyxel Group",
+      "別名": [
+        "合勤投控",
+        "合勤投資控股",
+        "合勤投資控股股份有限公司",
+        "Zyxel Group Corporation",
+        "Unizyx"
+      ],
+      "variants": [
+        {
+          "標籤": "黑字版",
+          "檔案": "assets/合勤控_ZyxelGroup_logo_黑字版.jpg",
+          "來源網址": "https://www.zyxelgroup.com/images/new/Zyxel_group_logo_bk_436_195.jpg（官網首頁 header）",
+          "版權備註": "合勤投控官方網站取得，JPG 白底，僅供內部新聞/報導用途使用"
+        },
+        {
+          "標籤": "白字版",
+          "檔案": "assets/合勤控_ZyxelGroup_logo_白字版.png",
+          "來源網址": "https://www.zyxelgroup.com/images/new/img_data/zyxel_group_logo.png（官網頁尾）",
+          "版權備註": "合勤投控官方網站取得，透明背景白字，僅適用深色底，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T17:08:03+08:00"
     }
   ]
 }
