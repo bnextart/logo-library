@@ -1991,6 +1991,25 @@
         }
       ],
       "新增日期": "2026-12-31T17:40:00+08:00"
+    },
+    {
+      "中文名稱": "全景軟體",
+      "英文名稱": "Changing Information Technology",
+      "別名": [
+        "全景",
+        "Changing",
+        "Changing Information Technology Inc.",
+        "全景軟體股份有限公司"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/全景軟體_Changing_logo.png",
+          "來源網址": "https://www.changingtec.com/assets/images/index/logo.png（官網首頁 header）",
+          "版權備註": "全景軟體官方網站取得，PNG 150×20 透明背景，解析度低（官網無較大/向量版）；深色底不易辨識，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T18:05:00+08:00"
     }
   ]
 }
