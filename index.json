@@ -1846,6 +1846,63 @@
         }
       ],
       "新增日期": "2026-12-31T14:37:11+08:00"
+    },
+    {
+      "中文名稱": "信驊",
+      "英文名稱": "ASPEED",
+      "別名": [
+        "信驊科技",
+        "信驊科技股份有限公司",
+        "ASPEED Technology",
+        "ASPEED Technology Inc."
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/信驊_ASPEED_logo.svg",
+          "來源網址": "https://www.aspeedtech.com/public/images/brand/logo.svg（官網首頁 header）",
+          "版權備註": "信驊科技官方網站取得，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T15:00:24+08:00"
+    },
+    {
+      "中文名稱": "新唐",
+      "英文名稱": "Nuvoton",
+      "別名": [
+        "新唐科技",
+        "新唐科技股份有限公司",
+        "Nuvoton Technology",
+        "Nuvoton Technology Corporation"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/新唐_Nuvoton_logo.svg",
+          "來源網址": "https://commons.wikimedia.org/wiki/File:Nuvoton_Technology_logo.svg",
+          "版權備註": "Wikimedia Commons（僅文字與簡單圖形，公有領域），新唐官方 logo，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T15:00:24+08:00"
+    },
+    {
+      "中文名稱": "華邦電",
+      "英文名稱": "Winbond",
+      "別名": [
+        "華邦電子",
+        "華邦電子股份有限公司",
+        "Winbond Electronics",
+        "Winbond Electronics Corporation"
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/華邦電_Winbond_logo.svg",
+          "來源網址": "https://commons.wikimedia.org/wiki/File:Winbond_Electronics_logo.svg",
+          "版權備註": "Wikimedia Commons（公有領域文字商標），華邦官方 logo，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T15:00:24+08:00"
     }
   ]
 }
