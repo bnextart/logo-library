@@ -1808,6 +1808,44 @@
         }
       ],
       "新增日期": "2026-12-16T17:37:46+08:00"
+    },
+    {
+      "中文名稱": "力旺電子",
+      "英文名稱": "eMemory",
+      "別名": [
+        "力旺",
+        "力旺電子股份有限公司",
+        "eMemory Technology",
+        "eMemory Technology Inc."
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/力旺電子_eMemory_logo.svg",
+          "來源網址": "https://www.ememory.com.tw/（首頁 header 內嵌 SVG，顏色固定為頁面顯示的 #FEBD18）",
+          "版權備註": "力旺電子官方網站內嵌向量，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T14:37:11+08:00"
+    },
+    {
+      "中文名稱": "瑞昱半導體",
+      "英文名稱": "Realtek",
+      "別名": [
+        "瑞昱",
+        "瑞昱半導體股份有限公司",
+        "Realtek Semiconductor",
+        "Realtek Semiconductor Corp."
+      ],
+      "variants": [
+        {
+          "標籤": "標準版",
+          "檔案": "assets/瑞昱半導體_Realtek_logo.svg",
+          "來源網址": "https://commons.wikimedia.org/wiki/File:Realtek_logotype.svg",
+          "版權備註": "Wikimedia Commons（僅文字與簡單圖形，公有領域），瑞昱官方 logo，僅供內部新聞/報導用途使用"
+        }
+      ],
+      "新增日期": "2026-12-31T14:37:11+08:00"
     }
   ]
 }
